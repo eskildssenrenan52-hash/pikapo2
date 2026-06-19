@@ -1,0 +1,27 @@
+{
+  "name": "PlayerSave",
+  "type": "object",
+  "properties": {
+    "save_name": {
+      "type": "string"
+    },
+    "player_data": {
+      "type": "string",
+      "description": "JSON stringified player state"
+    },
+    "play_time": {
+      "type": "number",
+      "default": 0
+    },
+    "level": {
+      "type": "number",
+      "default": 1
+    },
+    "last_saved": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "save_name"
+  ]
+}
